@@ -1,0 +1,9 @@
+{
+ "header": {
+  "refTime": "2026-04-22T14:17:49Z",
+  "source": "The GEBCO_2026 Grid, GEBCO Bathymetric Compilation Group",
+  "citation": "GEBCO Bathymetric Compilation Group 2026 (2026). The GEBCO_2026 Grid - a continuous terrain model for oceans and land at 15 arc-second intervals. NERC EDS British Oceanographic Data Centre NOC."
+ },
+ "version": "01cdb4ef0fb4",
+ "index": "land/relief/index.json"
+}

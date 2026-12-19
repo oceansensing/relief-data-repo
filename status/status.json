@@ -1,0 +1,35 @@
+{
+ "schema": 2,
+ "generated": "2026-12-19T14:42:44Z",
+ "mode": "full",
+ "run": {
+  "id": "50500019122",
+  "url": "https://github.com/oceansensing/relief-data-repo/actions/runs/50500019122"
+ },
+ "schedule": {
+  "crons": [],
+  "longestGapHours": null
+ },
+ "products": {
+  "relief": {
+   "title": "The Earth's relief, ocean and land: depths and heights from GEBCO's newest yearly grid, as tile archives",
+   "roots": [
+    "relief.json"
+   ],
+   "fate": "carried",
+   "reason": "not due: checked 65.0 h ago, runs every 720 h",
+   "checked": "2026-12-19T14:42:44Z",
+   "updated": "2026-12-16T21:41:39Z",
+   "hour": "2026-04-22T14:17:49Z",
+   "modelRun": null,
+   "source": "The GEBCO_2026 Grid, GEBCO Bathymetric Compilation Group",
+   "hours": [
+    "2026-04-22T14:17:49Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 5784.42,
+   "nearestOffsetHours": 5784.42
+  }
+ }
+}

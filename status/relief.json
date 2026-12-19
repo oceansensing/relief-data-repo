@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "relief",
+ "title": "The Earth's relief, ocean and land: depths and heights from GEBCO's newest yearly grid, as tile archives",
+ "fate": "carried",
+ "reason": "not due: checked 65.0 h ago, runs every 720 h",
+ "checked": "2026-12-16T21:41:39Z",
+ "updated": "2026-12-16T21:41:39Z",
+ "hour": "2026-04-22T14:17:49Z",
+ "modelRun": null,
+ "source": "The GEBCO_2026 Grid, GEBCO Bathymetric Compilation Group",
+ "hours": [
+  "2026-04-22T14:17:49Z"
+ ],
+ "files": {
+  "relief.json": {
+   "bytes": 402,
+   "sha256": "a4d0aa18a0cdad221c73ef75cd80bcfa13af3720ec4d874a3e94c23aeccaa7dc"
+  }
+ },
+ "trees": {
+  "land/relief": "01cdb4ef0fb4"
+ }
+}
